@@ -1,0 +1,15 @@
+ID,Titulo,Precondicion,Pasos,Resultado esperado,Resultyado obtenido,Estado,Fecha
+CP-01,Verificar precio del pack en carrito y en pantalla de pago,El carrito esta vacio,"Paso1: Entrar a la plataforma de venta de tickts
+Paso2: Abrir la pagina del evento
+Paso3: Seleccionar un pack de entradas y agregar al carrito.
+Paso4: Revisar el total del carrito
+Paso5: Avanzar a la pantalla de pago y revisar el total antes de confirmar","El carrito y la pantalla de pago muestra $70000 con el cargo 
+de la plataforma incluido","Ejecucion Simulada Carrito mostro $70000 
+y la pantalla de pago $80000 sin cargos extra",Falló,27/11/2026
+CP-02,Verificar precio del pack en carrito y en pantalla de pago,El carrito esta vacio,"Paso1: Entrar a la plataforma de venta de tickts
+Paso2: Abrir la pagina del evento
+Paso3: Seleccionar un pack de entradas y agregar al carrito.
+Paso4: Revisar el total del carrito
+Paso5: Avanzar a la pantalla de pago y revisar el total antes de confirmar","El carrito y la pantalla de pago muestra $70000 con el cargo 
+de la plataforma incluido","Ejecucion Simulada 2 Carrito mostro $70000 
+y la pantalla de pago $70000 sin diferencias",Pasó,27/11/2026
